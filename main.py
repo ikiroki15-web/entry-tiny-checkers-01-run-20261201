@@ -19,7 +19,7 @@ for s in G:
  if r==0:m+=(0,8,4,8)[s]
  PT[1][s]=m;PT[3][31-s]=-m
  k=3*(min(f,7-f)+min(r,7-r))-6;PT[2][s]=k;PT[4][31-s]=-k
-TT={};KL=[0]*256;HI=[0]*2048;ND=[0];LM=10000;MT=10**5
+TT={};KL=[0]*256;HI=[0]*2048;ND=[0];LM=20000;MT=10**5
 class X(Exception):pass
 def jp(s,pa,ca,ot,b,sd,k):
  a=0
